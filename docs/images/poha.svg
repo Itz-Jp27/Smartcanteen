@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#ecfdf5"/>
+  <circle cx="200" cy="205" r="130" fill="#ffffff" stroke="#d1fae5" stroke-width="8"/>
+  <circle cx="200" cy="205" r="95" fill="#fde047"/>
+  <circle cx="170" cy="185" r="8" fill="#854d0e"/>
+  <circle cx="220" cy="195" r="7" fill="#15803d"/>
+  <circle cx="195" cy="225" r="9" fill="#854d0e"/>
+  <circle cx="230" cy="175" r="6" fill="#15803d"/>
+  <circle cx="175" cy="215" r="6" fill="#ca8a04"/>
+  <path d="M240 165 Q265 155 275 180 Q250 190 240 165 Z" fill="#fef08a" stroke="#eab308" stroke-width="3"/>
+  <text x="200" y="362" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#065f46">Poha &amp; Chutney</text>
+</svg>

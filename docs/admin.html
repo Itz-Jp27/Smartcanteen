@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | RNSIT Smart Canteen</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <div class="brand-icon">SC</div>
+                <div class="brand-text">
+                    <h1>RNSIT Smart Canteen</h1>
+                    <span>Admin Management Portal</span>
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Student Menu</a>
+                <a href="admin.html" class="nav-link active">Admin Portal</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="admin-container">
+
+        <!-- Simple Demonstration Passcode Gate -->
+        <section id="adminLoginSection" class="card-box admin-login-box">
+            <h2 style="color: var(--emerald-800); margin-bottom: 0.5rem;">Admin Access</h2>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.25rem;">
+                Enter the demonstration admin passcode to manage menu items and view placed orders.
+            </p>
+            <form id="adminLoginForm" class="checkout-form">
+                <input
+                    type="password"
+                    id="adminPasscode"
+                    class="form-input"
+                    placeholder="Enter passcode (demo: admin123)"
+                    required
+                >
+                <button type="submit" class="btn btn-primary">Unlock Admin Portal</button>
+            </form>
+            <p style="margin-top: 0.9rem; font-size: 0.8rem; color: var(--text-muted);">
+                Demo Passcode: <strong>admin123</strong>
+            </p>
+        </section>
+
+        <!-- Admin Dashboard (Hidden until unlocked) -->
+        <section id="adminDashboard" style="display: none;">
+            <div class="card-box" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <div>
+                    <h2 style="color: var(--emerald-800);">Canteen Admin Dashboard</h2>
+                    <p id="adminRoleInfo" style="color: var(--text-muted); font-size: 0.9rem;"></p>
+                </div>
+                <button id="adminLogoutBtn" class="btn btn-outline btn-sm" type="button">Lock Portal</button>
+            </div>
+
+            <div class="admin-grid">
+                <!-- Add Food Item Form -->
+                <div class="card-box">
+                    <h3 style="color: var(--emerald-800); margin-bottom: 1rem;">Add New Food Item</h3>
+                    <form id="addFoodForm" class="checkout-form">
+                        <input type="text" id="foodName" class="form-input" placeholder="Food Item Name (e.g. Vada Pav)" required>
+                        <select id="foodCategory" class="form-select">
+                            <option value="Breakfast">Breakfast</option>
+                            <option value="Snacks">Snacks</option>
+                            <option value="Meals & Combos">Meals &amp; Combos</option>
+                            <option value="Beverages">Beverages</option>
+                        </select>
+                        <input type="number" id="foodPrice" class="form-input" placeholder="Price in Rs. (e.g. 30)" min="1" step="0.5" required>
+                        <select id="foodImage" class="form-select">
+                            <option value="images/default-food.svg">Default Canteen Plate</option>
+                            <option value="images/samosa.jpg">Samosa Image</option>
+                            <option value="images/masala-dosa.jpg">Masala Dosa Image</option>
+                            <option value="images/idli-vada.jpg">Idli Vada Image</option>
+                            <option value="images/veg-puff.jpg">Veg Puff Image</option>
+                            <option value="images/sandwich.jpg">Sandwich Image</option>
+                            <option value="images/maggi.jpg">Maggi Image</option>
+                            <option value="images/fried-rice.jpg">Fried Rice Image</option>
+                            <option value="images/breakfast-combo.jpg">Breakfast Combo Image</option>
+                            <option value="images/snack-combo.jpg">Snack Combo Image</option>
+                            <option value="images/meal-combo.jpg">Meal Combo Image</option>
+                            <option value="images/filter-coffee.jpg">Filter Coffee Image</option>
+                            <option value="images/tea.jpg">Tea Image</option>
+                            <option value="images/cold-drink.jpg">Cold Drink Image</option>
+                        </select>
+                        <input type="text" id="foodDesc" class="form-input" placeholder="Short description (optional)">
+                        <button type="submit" class="btn btn-primary">Add to Menu</button>
+                    </form>
+                </div>
+
+                <!-- Placed Orders Table (LIFO Stack) -->
+                <div class="card-box">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                        <h3 style="color: var(--emerald-800);">Placed Orders (Newest First)</h3>
+                        <button id="refreshOrdersBtn" class="btn btn-outline btn-sm" type="button">Refresh</button>
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Student</th>
+                                    <th>Items</th>
+                                    <th>Total</th>
+                                    <th>Time</th>
+                                </tr>
+                            </thead>
+                            <tbody id="ordersTableBody">
+                                <tr><td colspan="5">No orders placed yet.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Current Food Menu Management Table -->
+            <div class="card-box">
+                <h3 style="color: var(--emerald-800); margin-bottom: 1rem;">Manage Current Food Menu</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Category</th>
+                                <th>Price</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminMenuTableBody">
+                            <!-- Rendered by admin.js -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <footer>
+        RNS Institute of Technology • Object Oriented Programming Using Java (25BCSIC302) • 2026–2027
+    </footer>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

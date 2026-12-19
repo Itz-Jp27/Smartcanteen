@@ -1,0 +1,16 @@
+1|Idli Vada|Breakfast|35.00|images/idli-vada.jpg|Steamed soft idlis and crispy medu vada served with sambar and coconut chutney.
+2|Masala Dosa|Breakfast|55.00|images/masala-dosa.jpg|Golden crispy dosa stuffed with spiced potato masala, served with chutney and sambar.
+3|Poha & Chutney|Breakfast|30.00|images/poha.svg|Light flattened rice tempered with mustard seeds, curry leaves, peanuts, and lemon.
+4|Poori Sagu|Breakfast|50.00|images/poori-sagu.svg|Fluffy whole-wheat pooris served with mildly spiced vegetable sagu.
+5|Crispy Samosa (2 pcs)|Snacks|25.00|images/samosa.jpg|Golden fried pastry triangles filled with spiced potatoes and green peas.
+6|Veg Puff|Snacks|25.00|images/veg-puff.jpg|Flaky baked puff pastry stuffed with savory mixed vegetable masala.
+7|Veg Grilled Sandwich|Snacks|45.00|images/sandwich.jpg|Toasted sandwich layered with fresh veggies, green chutney, and melted cheese.
+8|Masala Maggi|Snacks|40.00|images/maggi.jpg|Hot and comforting noodles tossed with veggies and signature masala.
+9|Veg Fried Rice|Meals & Combos|70.00|images/fried-rice.jpg|Aromatic wok-tossed rice with fresh vegetables and mild soy-garlic seasoning.
+10|Breakfast Combo|Meals & Combos|55.00|images/breakfast-combo.jpg|Budget combo: 2 Idlis + 1 Vada + Hot Filter Coffee.
+11|Campus Snack Combo|Meals & Combos|55.00|images/snack-combo.jpg|Budget combo: 1 Samosa + 1 Veg Puff + Hot Masala Tea.
+12|Student Meal Combo|Meals & Combos|85.00|images/meal-combo.jpg|Budget combo: Veg Fried Rice + Chilled Cold Drink.
+13|Filter Coffee|Beverages|20.00|images/filter-coffee.jpg|Authentic South Indian filter coffee brewed fresh with frothy milk.
+14|Hot Masala Tea|Beverages|15.00|images/tea.jpg|Refreshing Indian chai brewed with ginger and cardamom.
+15|Chilled Cold Drink|Beverages|25.00|images/cold-drink.jpg|Ice-cold fizzy soft drink served chilled.
+16|Fresh Lemon Soda|Beverages|25.00|images/lemon-soda.svg|Zesty sparkling lemon soda with a pinch of salt and sugar.

@@ -1,0 +1,3 @@
+ORD-1001|Ananya Rao|1RN25CS012|Masala Dosa x1, Filter Coffee x1|75.00|19-12-2026 08:45
+ORD-1002|Rohan Sharma|1RN25IS034|Breakfast Combo x1, Crispy Samosa (2 pcs) x1|80.00|19-12-2026 08:55
+ORD-1003|Kiran Kumar|1RN25CS055|Masala Dosa x1, Filter Coffee x1|75.00|19-12-2026 09:22

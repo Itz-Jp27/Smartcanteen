@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#ecfdf5"/>
+  <circle cx="200" cy="195" r="120" fill="#ffffff" stroke="#10b981" stroke-width="8"/>
+  <circle cx="200" cy="195" r="88" fill="#d1fae5"/>
+  <text x="200" y="207" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#047857">RNSIT</text>
+  <text x="200" y="362" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#065f46">Smart Canteen</text>
+</svg>

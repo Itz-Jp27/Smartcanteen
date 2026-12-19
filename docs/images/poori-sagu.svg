@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#ecfdf5"/>
+  <circle cx="200" cy="205" r="135" fill="#ffffff" stroke="#d1fae5" stroke-width="8"/>
+  <ellipse cx="160" cy="210" rx="62" ry="52" fill="#f59e0b" stroke="#d97706" stroke-width="4"/>
+  <ellipse cx="225" cy="175" rx="58" ry="48" fill="#fbbf24" stroke="#d97706" stroke-width="4"/>
+  <circle cx="245" cy="245" r="42" fill="#84cc16" stroke="#65a30d" stroke-width="4"/>
+  <circle cx="240" cy="240" r="8" fill="#ea580c"/>
+  <circle cx="255" cy="252" r="7" fill="#fef08a"/>
+  <text x="200" y="362" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#065f46">Poori Sagu</text>
+</svg>
